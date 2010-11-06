@@ -7,11 +7,11 @@ For access to this page, send a message to <ajlyon@gmail.com>.
 * New item types:
 * New fields:
 * Adding fields to Item types:
-    * Add ISSN to: _Thesis_, _Book_, _Book Section_
-    * Add DOI to: _Book Section_, _Book_ ...?
-    * Add ISBN to: _Thesis_
-    * Add Publisher to _Journal Article_
+** Add ISSN to: _Thesis_, _Book_, _Book Section_
+** Add DOI to: _Book Section_, _Book_ ...?
+** Add ISBN to: _Thesis_
+** Add Publisher to _Journal Article_
 * Changes to existing fields:
-    * Creator types:
+** Creator types:
 
 
