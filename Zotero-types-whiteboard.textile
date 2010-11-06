@@ -6,6 +6,7 @@ For access to this page, send a message to <ajlyon@gmail.com>.
 
 * New item types:
 * New fields:
+** 
 * Adding fields to Item types:
 ** Add ISSN to: _Thesis_, _Book_, _Book Section_
 ** Add DOI to: _Book Section_, _Book_ ...?
@@ -14,4 +15,5 @@ For access to this page, send a message to <ajlyon@gmail.com>.
 * Changes to existing fields:
 ** Creator types:
 
-
+Larger changes that might be out of the scope of 2.1:
+* Flexible identifiers. There has been "discussion of the need for PubMedCentral IDs in NIH-funded research":http://forums.zotero.org/discussion/2289/; a nice solution would allow for the registration with Zotero of identifier types, and they could be added a la creators. The current DOI, ISSN, ISBN could be folded into such a field; PMCID and several other identifiers would be added from the get-go.
