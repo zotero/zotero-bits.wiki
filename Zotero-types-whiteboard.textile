@@ -7,14 +7,17 @@ For access to this page, send a message to <ajlyon@gmail.com>.
 * New item types:
 ** Exhibition catalogue ("forum discussion":http://forums.zotero.org/discussion/13142). Somewhat special formatting required in APA and Chicago; perhaps could be supported without modifying CSL?
 * New fields:
-** 
+** Series Abbreviation ("ticket #1326":https://www.zotero.org/trac/ticket/1326)
+** Part Number ("ticket #1368":https://www.zotero.org/trac/ticket/1368) Not clear from report whether this is commonly needed and whether CSL can currently handle it. 
 * Adding fields to existing item types:
 ** Add ISSN to: _Book_, _Book Section_
-** Add DOI to: _Book Section_, _Book_ ...?
+** Add DOI to: _Book Section_, _Book_, _Encyclopedia Article_ ...? ("ticket #1716":https://www.zotero.org/trac/ticket/1716)
 ** Add ISBN, ISSN to _Thesis_ (see "forum discussion of Swedish practice":http://forums.zotero.org/discussion/3853/) Discussion recommends adding Publisher as well, but it looks like the publisher should be the university regardless
 ** Add Publisher to _Journal Article_. Not sure if needed for citation. "Discussion here":http://forums.zotero.org/discussion/8186
 ** Add event place to _Conference Paper_ (see "CSL mappings":http://gsl-nagoya-u.net/http/pub/csl-fields/conferencePaper.html; in this case there are useful meanings for both publication place and event place)
 ** Add publication place and event place to _Newspaper Article_ (for the former, see "forum discussion":http://forums.zotero.org/discussion/8684/; for the latter "CSL mappings":http://gsl-nagoya-u.net/http/pub/csl-fields/newspaperArticle.html; both newspaper city and byline place are meaningful)
+** Add Place, Type to _Document_ ("ticket #867":https://www.zotero.org/trac/ticket/867)
+** Add Institution, Number to _Manuscript_ ("ticket #867:https://www.zotero.org/trac/ticket/867)
 * Changes to existing fields:
 ** New creator types:
 *** Curator (in "discussion of exhibition catalogs":http://forums.zotero.org/discussion/13142). Avram is not too happy with this going into Book, this should only happen if Exhibition Catalogue is added
@@ -22,3 +25,4 @@ For access to this page, send a message to <ajlyon@gmail.com>.
 
 Larger changes that might be out of the scope of 2.1:
 * Flexible identifiers. There has been "discussion of the need for PubMedCentral IDs in NIH-funded research":http://forums.zotero.org/discussion/2289/; a nice solution would allow for the registration with Zotero of identifier types, and they could be added a la creators. The current DOI, ISSN, ISBN could be folded into such a field; PMCID and several other identifiers would be added from the get-go.
+* Publisher as a role-based field (like creator). Bruce describes this in "ticket #867":https://www.zotero.org/trac/ticket/867 -- Publisher, Issuing Institution.
