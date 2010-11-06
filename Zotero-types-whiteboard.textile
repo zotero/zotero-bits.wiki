@@ -5,6 +5,7 @@ For each proposed change, provide some examples, links to forum discussions, or 
 For access to this page, send a message to <ajlyon@gmail.com>.
 
 * New item types:
+** Exhibition catalogue (forums:http://forums.zotero.org/discussion/13142). Discussion notes requirements from APA and Chicago.
 * New fields:
 ** 
 * Adding fields to existing item types:
@@ -15,6 +16,8 @@ For access to this page, send a message to <ajlyon@gmail.com>.
 ** Add Place to _Newspaper Article_ ("mentioned on Forums":http://forums.zotero.org/discussion/8684/)
 * Changes to existing fields:
 ** New creator types:
+*** Curator (in "discussion of exhibition catalogs":http://forums.zotero.org/discussion/13142). Avram is not too happy with this going into Book, this should only happen if Exhibition Catalogue is added
+*** Publishing director (in French styles, "directeur de publication":http://forums.zotero.org/discussion/8565/ and in Hebrew styles, "מהדיר":http://forums.zotero.org/discussion/14805/, also exists in Russian publishing). Exists as "editorial-director" in CSL 1.0.
 
 Larger changes that might be out of the scope of 2.1:
 * Flexible identifiers. There has been "discussion of the need for PubMedCentral IDs in NIH-funded research":http://forums.zotero.org/discussion/2289/; a nice solution would allow for the registration with Zotero of identifier types, and they could be added a la creators. The current DOI, ISSN, ISBN could be folded into such a field; PMCID and several other identifiers would be added from the get-go.
