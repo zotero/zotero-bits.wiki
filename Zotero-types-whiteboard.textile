@@ -1,0 +1,17 @@
+Here, we're trying to work out changes to Zotero types for 2.1. Proposed changes should be well-justified and minimal-- larger reimaginings of the system are great, but they won't make the 2.1 release.
+
+For each proposed change, provide some examples, links to forum discussions, or explanation.
+
+For access to this page, send a message to <ajlyon@gmail.com>.
+
+* New item types:
+* New fields:
+* Adding fields to Item types:
+   * Add ISSN to: _Thesis_, _Book_, _Book Section_
+   * Add DOI to: _Book Section_, _Book_ ...?
+   * Add ISBN to: _Thesis_
+   * Add Publisher to _Journal Article_
+* Changes to existing fields:
+   * Creator types:
+
+
