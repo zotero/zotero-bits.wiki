@@ -17,7 +17,7 @@ For access to this page, send a message to <ajlyon@gmail.com>.
 ** Add event place to _Conference Paper_ (see "CSL mappings":http://gsl-nagoya-u.net/http/pub/csl-fields/conferencePaper.html; in this case there are useful meanings for both publication place and event place)
 ** Add publication place and event place to _Newspaper Article_ (for the former, see "forum discussion":http://forums.zotero.org/discussion/8684/; for the latter "CSL mappings":http://gsl-nagoya-u.net/http/pub/csl-fields/newspaperArticle.html; both newspaper city and byline place are meaningful)
 ** Add Place, Type to _Document_ ("ticket #867":https://www.zotero.org/trac/ticket/867)
-** Add Institution, Number to _Manuscript_ ("ticket #867:https://www.zotero.org/trac/ticket/867)
+** Add Institution, Number to _Manuscript_ ("ticket #867":https://www.zotero.org/trac/ticket/867)
 * Changes to existing fields:
 ** New creator types:
 *** Curator (in "discussion of exhibition catalogs":http://forums.zotero.org/discussion/13142). Avram is not too happy with this going into Book, this should only happen if Exhibition Catalogue is added
