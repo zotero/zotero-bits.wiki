@@ -1,9 +1,21 @@
 New item type proposal: *Journal Issue*
 
 *Explanation*
+An issue of a periodical.
 
-_English Name:_
-_Zotero Name:_
+_English Name:_ Periodical
+_Zotero Name:_ periodicalIssue
 _Fields:_
+* Publication Title
+* Issue Title
+* Editor, what else? (creator field)
+* Number of pages
+.. and all the relevant fields from journalArticle ..
+* Publisher (if added to journalArticle)
 
 *Implications for CSL*
+Not an CSL type. Treat as book?
+
+*General Discussion*
+* Requested fairly frequently, usually without evidence of use in citations, but note ("1":http://forums.zotero.org/discussion/13117/, "2":http://forums.zotero.org/discussion/5945/).
+* Use for issues of magazines, journals and newspapers?
