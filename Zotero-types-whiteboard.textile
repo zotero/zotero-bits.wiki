@@ -29,4 +29,4 @@ For access to this page, send a message to <ajlyon@gmail.com>.
 
 Larger changes that might be out of the scope of 2.1:
 * Flexible identifiers. There has been "discussion of the need for PubMedCentral IDs in NIH-funded research":http://forums.zotero.org/discussion/2289/; a nice solution would allow for the registration with Zotero of identifier types, and they could be added a la creators. The current DOI, ISSN, ISBN could be folded into such a field; PMCID and several other identifiers would be added from the get-go.
-* Publisher as a role-based field (like creator). Bruce describes this in "ticket #867":https://www.zotero.org/trac/ticket/867 -- Publisher, Issuing Institution.
+* Publisher as a role-based field (like creator). Bruce describes this in "ticket #867":https://www.zotero.org/trac/ticket/867 -- Publisher, Issuing Institution. (Does this require CSL changes as well for, e.g., multiple places of publication?)
