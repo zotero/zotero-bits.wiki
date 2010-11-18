@@ -1,0 +1,9 @@
+New item type proposal: *Journal Issue*
+
+*Explanation*
+
+_English Name:_
+_Zotero Name:_
+_Fields:_
+
+*Implications for CSL*

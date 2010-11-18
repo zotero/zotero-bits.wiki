@@ -4,12 +4,12 @@ For each proposed change, provide some examples, links to forum discussions, or 
 
 For access to this page, send a message to <ajlyon@gmail.com>.
 
-* New item types:
-** Journal issue. Requested fairly frequently, usually without evidence of use in citations, but note ("1":http://forums.zotero.org/discussion/13117/, "2":http://forums.zotero.org/discussion/5945/)
-** Exhibition catalogue ("forum discussion":http://forums.zotero.org/discussion/13142). Somewhat special formatting required in APA and Chicago; perhaps could be supported without modifying CSL?
-** Changes to _Artwork_. There seems to be consensus that there is room for improvement, but not on what precisely to change. Thoughts? See "1":http://forums.zotero.org/discussion/1274/, "2":http://forums.zotero.org/discussion/1821/
-** Dataset. Needs clarification on necessary fields, CSL mappings. "Forum discussion":http://forums.zotero.org/discussion/4771/
-** Music score. "Forum discussion":http://forums.zotero.org/discussion/7706/
+* _New item types_:
+** [[JournalIssueType]] Journal issue. Requested fairly frequently, usually without evidence of use in citations, but note ("1":http://forums.zotero.org/discussion/13117/, "2":http://forums.zotero.org/discussion/5945/).
+** [[ExhibitionCatalogType]] Exhibition catalogue ("forum discussion":http://forums.zotero.org/discussion/13142). Somewhat special formatting required in APA and Chicago; perhaps could be supported without modifying CSL?
+** [[ArtworkChanges]] Changes to _Artwork_. There seems to be consensus that there is room for improvement, but not on what precisely to change. Thoughts? See "1":http://forums.zotero.org/discussion/1274/, "2":http://forums.zotero.org/discussion/1821/
+** [[DatasetType]]. Needs clarification on necessary fields, CSL mappings. "Forum discussion":http://forums.zotero.org/discussion/4771/
+** [[MusicScoreType]] Music score. "Forum discussion":http://forums.zotero.org/discussion/7706/
 * New fields:
 ** Series Abbreviation ("ticket #1326":https://www.zotero.org/trac/ticket/1326)
 ** Part Number ("ticket #1368":https://www.zotero.org/trac/ticket/1368) Not clear from report whether this is commonly needed and whether CSL can currently handle it. 
