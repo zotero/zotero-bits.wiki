@@ -1,0 +1,26 @@
+New item type proposal
+
+*Explanation*
+An issue of a periodical. When changing a Periodical item into a Journal Article (in the type drop-down), do something like what we already do when changing a Book into a Book Section.
+
+_English Name:_ Periodical
+_Zotero Name:_ periodicalIssue
+_Fields:_
+* Publication Title
+* Issue Title (for special issues)
+* Editor, what else? (creator field)
+* Number of pages
+* DOI (sometimes applied to individual issues)
+.. and all the relevant fields from journalArticle ..
+* Publisher (if added to journalArticle)
+
+*Implications for CSL*
+Not an CSL type. Treat as book?
+
+*Migration to Hierarchical Model*
+When the hierarchical model is implemented, how can we handle items of this type? Will it be possible to automatically associate article items with issue items?
+
+*General Discussion*
+* Requested fairly frequently, usually without evidence of use in citations, but note ("1":http://forums.zotero.org/discussion/13117/, "2":http://forums.zotero.org/discussion/5945/).
+* Use for issues of magazines, journals and newspapers? Is it necessary to make three distinct item types?
+*

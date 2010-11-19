@@ -2,10 +2,10 @@ Here, we're trying to work out changes to Zotero types for 2.1. Proposed changes
 
 For each proposed change, provide some examples, links to forum discussions, or explanation.
 
-For access to this page, send a message to <ajlyon@gmail.com>.
+For write access to this page, create a Github account and send a message to <ajlyon@gmail.com>.
 
 * _New item types_:
-** [[JournalIssueType]] Journal issue.
+** [[PeriodicalType]] A type for issues of a periodical / serial. This may cover some or all of journals, magazines, and newspapers.
 ** [[ExhibitionCatalogType]] Exhibition catalogue ("forum discussion":http://forums.zotero.org/discussion/13142). Somewhat special formatting required in APA and Chicago; perhaps could be supported without modifying CSL?
 ** [[ArtworkChanges]] Changes to _Artwork_. There seems to be consensus that there is room for improvement, but not on what precisely to change. Thoughts? See "1":http://forums.zotero.org/discussion/1274/, "2":http://forums.zotero.org/discussion/1821/
 ** [[DatasetType]]. Needs clarification on necessary fields, CSL mappings. "Forum discussion":http://forums.zotero.org/discussion/4771/
