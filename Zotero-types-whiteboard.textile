@@ -38,5 +38,5 @@ For write access to this page, create a Github account and send a message to <aj
 
 Larger changes that might be out of the scope of 2.1:
 * Flexible/extensible identifier system. There has been "discussion of the need for PubMedCentral IDs in NIH-funded research":http://forums.zotero.org/discussion/2289/; a nice solution would allow for the registration with Zotero of identifier types, and they could be added a la creators. The current DOI, ISSN, ISBN could be folded into such a field; PMCID and several other identifiers would be added from the get-go.
-* Publisher as a role-based field (like creator). Bruce describes this in "ticket #867":https://www.zotero.org/trac/ticket/867 -- Publisher, Issuing Institution. (Does this require CSL changes as well for, e.g., multiple places of publication?)
+* Publisher as a role-based field (like creator). This would improve support for publishing institutions and multiple publishers (in which case there could be multiple places of publication). See also "Zotero ticket #867":https://www.zotero.org/trac/ticket/867 and "CSL ticket 15":http://bitbucket.org/bdarcus/csl-schema/issue/15/move-publisher-to-cs-names. This requires both changes to Zotero and CSL/citeproc.
 * Hierarchical item types (=inter-item relations with explicit semantic value)
