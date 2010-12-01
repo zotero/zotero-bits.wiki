@@ -16,7 +16,7 @@ For write access to this page, create a Github account and send a message to <aj
 ** Part Number ("ticket #1368":https://www.zotero.org/trac/ticket/1368) Not clear from report whether this is commonly needed and whether CSL can currently handle it. 
 
 * Adding fields to existing item types:
-** Add ISSN to: _Book_, _Book Section_ (Series are sometimes assigned ISSNs)
+** Add ISSN to: _Book_, _Book Section_ (Series are sometimes assigned ISSNs), _Report_
 ** Add DOI to: _Book Section_, _Book_, _Encyclopedia Article_ ...? ("ticket #1716":https://www.zotero.org/trac/ticket/1716)
 ** Add ISBN, ISSN to _Thesis_ (see "forum discussion of Swedish practice":http://forums.zotero.org/discussion/3853/) Discussion recommends adding Publisher as well, but it looks like the publisher should be the university regardless
 ** Add Publisher to _Journal Article_. Not sure if needed for citation. "Discussion here":http://forums.zotero.org/discussion/8186
@@ -35,8 +35,10 @@ For write access to this page, create a Github account and send a message to <aj
 *** Curator (in "discussion of exhibition catalogs":http://forums.zotero.org/discussion/13142). Avram is not too happy with this going into Book, this should only happen if Exhibition Catalogue is added
 *** Publishing director (in French styles, "directeur de publication":http://forums.zotero.org/discussion/8565/ and in Hebrew styles, "מהדיר":http://forums.zotero.org/discussion/14805/, also exists in Russian publishing). Exists as "editorial-director" in CSL 1.0.
 *** Advisor for thesis type. Requested sometimes-- considered basic bibliographic info, but not known to be used in citations
-** Date field changes. Fuzzy dates, date ranges.
+** Maps: Add "dimensions" field, as discussed in the forums ("1":http://forums.zotero.org/discussion/8829/field-scale-for-maps/?Focus=40817#Comment_40817, "2":http://forums.zotero.org/discussion/8920/create-fields-for-already-existing-variables-suggestion-on-mapping/?Focus=41485#Comment_41485). Both "Dimensions" and the existing "Scale" field will hopefully be getting corresponding fields in CSL 1.0.1 or so; "Bruce seems to be on board":http://sourceforge.net/mailarchive/message.php?msg_name=fbb7c5df0909211630o1848677bi85c4dc13df012ee2%40mail.gmail.com 
+** Date field changes. Fuzzy dates, date ranges. This will likely be related to the draft EDTF proposal, with additional support for seasons, which EDTF doesn't do. While the proposed edtf-js implementation of EDTF is certainly not in the Zotero 2.1 timeline, minimal support for ranges or fuzzy dates could be tacked on to existing date parser.
 
 Larger changes that might be out of the scope of 2.1:
 * Flexible/extensible identifier system. There has been "discussion of the need for PubMedCentral IDs in NIH-funded research":http://forums.zotero.org/discussion/2289/; a nice solution would allow for the registration with Zotero of identifier types, and they could be added a la creators. The current DOI, ISSN, ISBN could be folded into such a field; PMCID and several other identifiers would be added from the get-go.
 * Publisher as a role-based field (like creator). Bruce describes this in "ticket #867":https://www.zotero.org/trac/ticket/867 -- Publisher, Issuing Institution. (Does this require CSL changes as well for, e.g., multiple places of publication?)
+* Hierarchical item types (=inter-item relations with explicit semantic value)
