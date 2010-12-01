@@ -30,12 +30,12 @@ For write access to this page, create a Github account and send a message to <aj
 *** Original publication date ("Forum":http://forums.zotero.org/discussion/3673/)
 *** Original publisher, place
 
-* Changes to existing fields:
+* Changes to existing Zotero fields:
 ** New creator types:
 *** Curator (in "discussion of exhibition catalogs":http://forums.zotero.org/discussion/13142). Avram is not too happy with this going into Book, this should only happen if Exhibition Catalogue is added
 *** Publishing director (in French styles, "directeur de publication":http://forums.zotero.org/discussion/8565/ and in Hebrew styles, "מהדיר":http://forums.zotero.org/discussion/14805/, also exists in Russian publishing). Exists as "editorial-director" in CSL 1.0.
 *** Advisor for thesis type. Requested sometimes-- considered basic bibliographic info, but not known to be used in citations
-** Maps: Add "dimensions" field, as discussed in the forums ("1":http://forums.zotero.org/discussion/8829/field-scale-for-maps/?Focus=40817#Comment_40817, "2":http://forums.zotero.org/discussion/8920/create-fields-for-already-existing-variables-suggestion-on-mapping/?Focus=41485#Comment_41485). Both "Dimensions" and the existing "Scale" field will hopefully be getting corresponding fields in CSL 1.0.1 or so; "Bruce seems to be on board":http://sourceforge.net/mailarchive/message.php?msg_name=fbb7c5df0909211630o1848677bi85c4dc13df012ee2%40mail.gmail.com 
+** "Zotero to CSL field mappings":http://gsl-nagoya-u.net/http/pub/csl-fields/index.html: pending the addition of the CSL variables "scale" and "dimensions" (which might make it into CSL 1.0.1, but it's unclear whether CSL 1.0.1 will be released before Zotero 2.1 final), the Zotero "scale" field can be mapped to the CSL "scale" field. In addition, several Zotero fields could be remapped to the CSL "dimensions" field (e.g. "artworkSize", which now maps to "genre", and "runningTime", which is currently unmapped). "Related CSL ticket":http://bitbucket.org/bdarcus/csl-schema/issue/27/add-variables-scale-and-dimensions. Related forum threads: "1":http://forums.zotero.org/discussion/8829/field-scale-for-maps/?Focus=40817#Comment_40817, "2":http://forums.zotero.org/discussion/8920/create-fields-for-already-existing-variables-suggestion-on-mapping/?Focus=41485#Comment_41485
 ** Date field changes. Fuzzy dates, date ranges. This will likely be related to the draft EDTF proposal, with additional support for seasons, which EDTF doesn't do. While the proposed edtf-js implementation of EDTF is certainly not in the Zotero 2.1 timeline, minimal support for ranges or fuzzy dates could be tacked on to existing date parser.
 
 Larger changes that might be out of the scope of 2.1:
