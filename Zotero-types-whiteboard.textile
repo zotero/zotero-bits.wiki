@@ -29,6 +29,7 @@ For write access to this page, create a Github account and send a message to <aj
 ** Add Place, Type to _Document_ ("ticket #867":https://www.zotero.org/trac/ticket/867)
 ** Add Institution, Number to _Manuscript_ ("ticket #867":https://www.zotero.org/trac/ticket/867)
 ** Add new Zotero fields that map to the CSL 1.0 variables "original-publisher", "original-publisher-place" and "original-date" (see also this "forum thread":http://forums.zotero.org/discussion/3673/). These fields are probably most important for the "book" and "bookSection" Zotero item types.
+** Map the Zotero field Library Catalogue to a CSL variable - necessary e.g. for MLA: http://forums.zotero.org/discussion/15445
 
 * Changes to existing Zotero fields:
 ** New creator types:
