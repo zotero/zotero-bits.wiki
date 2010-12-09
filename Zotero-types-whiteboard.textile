@@ -20,7 +20,7 @@ For write access to this page, create a Github account and send a message to <aj
 * Adding fields to existing item types:
 ** Add ISSN to: _Book_, _Book Section_ (Series are sometimes assigned ISSNs), _Report_
 ** Add DOI to: _Book Section_, _Book_, _Encyclopedia Article_ ...? ("ticket #1716":https://www.zotero.org/trac/ticket/1716)
-** Add ISBN, ISSN to _Thesis_ (see "forum discussion of Swedish practice":http://forums.zotero.org/discussion/3853/) Discussion recommends adding Publisher as well, but it looks like the publisher should be the university regardless
+** Add ISBN, ISSN, seriesNumber and series to _Thesis_ (see "forum discussion of Swedish practice":http://forums.zotero.org/discussion/3853/) Discussion recommends adding Publisher as well, but it looks like the publisher should be the university regardless
 ** Add Publisher to _Journal Article_. Not sure if needed for citation. "Discussion here":http://forums.zotero.org/discussion/8186
 ** Add Section to _Journal Article_ (note that a 'section' is not an 'issue', see "forum discussion":http://forums.zotero.org/discussion/10138/).
 ** Add event place to _Conference Paper_ (see "CSL mappings":http://gsl-nagoya-u.net/http/pub/csl-fields/conferencePaper.html; in this case there are useful meanings for both publication place and event place)
