@@ -13,11 +13,9 @@ For write access to this page, create a Github account and send a message to <aj
 * _Changes to item type / new item type_
 ** [[ArtworkChanges]] Changes to _Artwork_. There seems to be consensus that there is room for improvement, but not on what precisely to change. Thoughts? See "1":http://forums.zotero.org/discussion/1274/, "2":http://forums.zotero.org/discussion/1821/ Specifically, some people feel the type should be split, for images/2D artwork and 3D objects (roughly speaking).
 
-* New fields:
-** Series Abbreviation ("ticket #1326":https://www.zotero.org/trac/ticket/1326)
-** Part Number ("ticket #1368":https://www.zotero.org/trac/ticket/1368) Not clear from report whether this is commonly needed and whether CSL can currently handle it. 
-
 * Adding fields to existing item types:
+** (new field) Add "Series Abbr"/seriesAbbreviation to book and bookSection, map to "short" form of collection-title in CSL ("ticket #1326":https://www.zotero.org/trac/ticket/1326)
+** (new field) Add "Part Number"/partNumber to journalArticle, map to number in CSL ("ticket #1368":https://www.zotero.org/trac/ticket/1368)
 ** Add ISSN to: _Book_, _Book Section_ (Series are sometimes assigned ISSNs), _Report_
 ** Add DOI to: _Book Section_, _Book_, _Encyclopedia Article_ ...? ("ticket #1716":https://www.zotero.org/trac/ticket/1716)
 ** Add ISBN, ISSN, seriesNumber and series to _Thesis_ (see "forum discussion of Swedish practice":http://forums.zotero.org/discussion/3853/) Discussion recommends adding Publisher as well, but it looks like the publisher should be the university regardless
