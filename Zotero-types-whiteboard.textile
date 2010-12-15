@@ -1,6 +1,6 @@
-Here, we're trying to work out changes to Zotero types for 2.1. Proposed changes should be well-justified and minimal-- larger reimaginings of the system are great, but they won't make the 2.1 release.
+Here, we're trying to work out changes to Zotero item types for Zotero 2.1. Proposed changes should be well-justified and minimal-- larger re-imaginings won't make it into the 2.1 release.
 
-For each proposed change, provide some examples, links to forum discussions, or explanation.
+For each proposed change, provide an explanation, preferable with some examples or links to forum discussions. Available resources include the "Zotero tickets tagged with 'schema-update'":https://www.zotero.org/trac/query?status=accepted&status=assigned&status=new&status=reopened&order=priority&keywords=schema-update and the "mapping of Zotero to CSL fields":http://gsl-nagoya-u.net/http/pub/csl-fields/index.html.
 
 For write access to this page, create a Github account and send a message to <ajlyon@gmail.com>.
 
@@ -14,8 +14,8 @@ For write access to this page, create a Github account and send a message to <aj
 ** [[ArtworkChanges]] Changes to _Artwork_. There seems to be consensus that there is room for improvement, but not on what precisely to change. Thoughts? See "1":http://forums.zotero.org/discussion/1274/, "2":http://forums.zotero.org/discussion/1821/ Specifically, some people feel the type should be split, for images/2D artwork and 3D objects (roughly speaking).
 
 * Adding fields to existing item types:
-** (new field) Add "Series Abbr"/seriesAbbreviation to book and bookSection, map to "short" form of collection-title in CSL ("ticket #1326":https://www.zotero.org/trac/ticket/1326)
-** (new field) Add "Part Number"/partNumber to journalArticle, map to number in CSL ("ticket #1368":https://www.zotero.org/trac/ticket/1368)
+** (new field) Add "Series Abbr"/*seriesAbbreviation* to _book_ and _bookSection_, map to "short" form of *collection-title* in CSL ("ticket #1326":https://www.zotero.org/trac/ticket/1326)
+** (new field) Add "Part Number"/*partNumber* to _journalArticle_, map to *number* in CSL ("ticket #1368":https://www.zotero.org/trac/ticket/1368)
 ** Add ISSN to: _Book_, _Book Section_ (Series are sometimes assigned ISSNs), _Report_
 ** Add DOI to: _Book Section_, _Book_, _Encyclopedia Article_ ...? ("ticket #1716":https://www.zotero.org/trac/ticket/1716)
 ** Add ISBN, ISSN, seriesNumber and series to _Thesis_ (see "forum discussion of Swedish practice":http://forums.zotero.org/discussion/3853/) Discussion recommends adding Publisher as well, but it looks like the publisher should be the university regardless
@@ -34,7 +34,7 @@ For write access to this page, create a Github account and send a message to <aj
 *** Curator (in "discussion of exhibition catalogs":http://forums.zotero.org/discussion/13142). Avram is not too happy with this going into Book, this should only happen if Exhibition Catalogue is added
 *** Publishing director (in French styles, "directeur de publication":http://forums.zotero.org/discussion/8565/ and in Hebrew styles, "מהדיר":http://forums.zotero.org/discussion/14805/, also exists in Russian publishing). Exists as "editorial-director" in CSL 1.0.
 *** Advisor for thesis type. Requested sometimes-- considered basic bibliographic info, but not known to be used in citations
-** "Zotero to CSL field mappings":http://gsl-nagoya-u.net/http/pub/csl-fields/index.html: pending the addition of the CSL variables "scale" and "dimensions" (which might make it into CSL 1.0.1, but it's unclear whether CSL 1.0.1 will be released before Zotero 2.1 final), the Zotero "scale" field can be mapped to the CSL "scale" field. In addition, several Zotero fields could be remapped to the CSL "dimensions" field (e.g. "artworkSize", which now maps to "genre", and "runningTime", which is currently unmapped). "Related CSL ticket":http://bitbucket.org/bdarcus/csl-schema/issue/27/add-variables-scale-and-dimensions. Related forum threads: "1":http://forums.zotero.org/discussion/8829/field-scale-for-maps/?Focus=40817#Comment_40817, "2":http://forums.zotero.org/discussion/8920/create-fields-for-already-existing-variables-suggestion-on-mapping/?Focus=41485#Comment_41485
+** Pending the addition of the CSL variables "scale" and "dimensions" (which might make it into CSL 1.0.1, but it's unclear whether CSL 1.0.1 will be released before Zotero 2.1 final), the Zotero "scale" field can be mapped to the CSL "scale" field. In addition, several Zotero fields could be remapped to the CSL "dimensions" field (e.g. "artworkSize", which now maps to "genre", and "runningTime", which is currently unmapped). "Related CSL ticket":http://bitbucket.org/bdarcus/csl-schema/issue/27/add-variables-scale-and-dimensions. Related forum threads: "1":http://forums.zotero.org/discussion/8829/field-scale-for-maps/?Focus=40817#Comment_40817, "2":http://forums.zotero.org/discussion/8920/create-fields-for-already-existing-variables-suggestion-on-mapping/?Focus=41485#Comment_41485
 ** Date field changes. Fuzzy dates, date ranges. This will likely be related to the draft EDTF proposal, with additional support for seasons, which EDTF doesn't do. While the proposed edtf-js implementation of EDTF is certainly not in the Zotero 2.1 timeline, minimal support for ranges or fuzzy dates could be tacked on to existing date parser.
 
 Larger changes that might be out of the scope of 2.1:
