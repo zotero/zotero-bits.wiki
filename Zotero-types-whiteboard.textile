@@ -1,6 +1,6 @@
 Here, we're trying to work out changes to Zotero item types for Zotero 2.1. Proposed changes should be well-justified and minimal-- larger re-imaginings won't make it into the 2.1 release.
 
-For each proposed change, provide an explanation, preferable with some examples or links to forum discussions. Available resources include the "Zotero tickets tagged with 'schema-update'":https://www.zotero.org/trac/query?status=accepted&status=assigned&status=new&status=reopened&order=priority&keywords=schema-update and the "mapping of Zotero to CSL fields":http://gsl-nagoya-u.net/http/pub/csl-fields/index.html.
+For each proposed change, provide an explanation, preferable with some examples or links to forum discussions. Available resources include the "Zotero tickets tagged with 'schema-update'":https://www.zotero.org/trac/query?status=accepted&status=assigned&status=new&status=reopened&order=priority&keywords=schema-update and the "mapping of Zotero to CSL fields":http://gsl-nagoya-u.net/http/pub/csl-fields/index.html. For clarity, please surround Zotero field labels by quotes ("# of Pages"), and format Zotero and CSL field names in bold (*numPages* and *number-of-pages*).
 
 For write access to this page, create a Github account and send a message to <ajlyon@gmail.com>.
 
