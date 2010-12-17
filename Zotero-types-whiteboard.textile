@@ -17,7 +17,7 @@ For write access to this page, create a Github account and send a message to <aj
 ** (new field) Add "Series Abbr"/*seriesAbbreviation* to _book_ and _bookSection_, map to "short" form of *collection-title* in CSL ("ticket #1326":https://www.zotero.org/trac/ticket/1326)
 ** (new field) Add "Part Number"/*partNumber* to _journalArticle_, map to *number* in CSL ("ticket #1368":https://www.zotero.org/trac/ticket/1368)
 ** Add ISSN to: _Book_, _Book Section_ (Series are sometimes assigned ISSNs), _Report_
-** Add DOI to: _Book Section_, _Book_, _Encyclopedia Article_ ...? ("ticket #1716":https://www.zotero.org/trac/ticket/1716)
+** Add "DOI"/*DOI* to _book_, _bookSection_, _encyclopediaArticle_ ("ticket #1716":https://www.zotero.org/trac/ticket/1716)
 ** Add ISBN, ISSN, seriesNumber and series to _Thesis_ (see "forum discussion of Swedish practice":http://forums.zotero.org/discussion/3853/) Discussion recommends adding Publisher as well, but it looks like the publisher should be the university regardless
 ** Add Publisher to _Journal Article_. Not sure if needed for citation. "Discussion here":http://forums.zotero.org/discussion/8186
 ** Add Section to _Journal Article_ (note that a 'section' is not an 'issue', see "forum discussion":http://forums.zotero.org/discussion/10138/).
