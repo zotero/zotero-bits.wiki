@@ -32,7 +32,7 @@ For write access to this page, create a Github account and send a message to <aj
 * Changes to existing Zotero fields:
 ** New creator types:
 *** Curator (in "discussion of exhibition catalogs":http://forums.zotero.org/discussion/13142). Avram is not too happy with this going into Book, this should only happen if Exhibition Catalogue is added
-*** "Publishing Director", map to *editorial-director* in CSL (this creator type is used in French, "directeur de publication":http://forums.zotero.org/discussion/8565/, Hebrew, "מהדיר":http://forums.zotero.org/discussion/14805/, and Russian).
+*** "Publishing Director", map to *editorial-director* in CSL (this creator type is used in French, "directeur de publication":http://forums.zotero.org/discussion/8565/, Hebrew, "מהדיר":http://forums.zotero.org/discussion/14805/, and Russian). (Rintze: should this creator type be added tot the _book_ and _bookSection_ item types?)
 *** Advisor for thesis type. Requested sometimes-- considered basic bibliographic info, but not known to be used in citations
 ** Date field changes. Fuzzy dates, date ranges. This will likely be related to the draft EDTF proposal, with additional support for seasons, which EDTF doesn't do. While the proposed edtf-js implementation of EDTF is certainly not in the Zotero 2.1 timeline, minimal support for ranges or fuzzy dates could be tacked on to existing date parser.
 
