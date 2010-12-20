@@ -5,6 +5,8 @@ New item type proposal: *Dataset*
 "http://owl.english.purdue.edu/owl/resource/560/10/":http://owl.english.purdue.edu/owl/resource/560/10/ (under "Data Sets")
 "http://forums.zotero.org/discussion/3706/data-files/":http://forums.zotero.org/discussion/3706/data-files/
 "http://forums.zotero.org/discussion/7928":http://forums.zotero.org/discussion/7928, "http://forums.zotero.org/discussion/7911/":http://forums.zotero.org/discussion/7911/ and "http://thedata.org/citation/standard":http://thedata.org/citation/standard
+"http://forums.zotero.org/discussion/2303/":http://forums.zotero.org/discussion/2303/
+"http://forums.zotero.org/discussion/10458/":http://forums.zotero.org/discussion/10458/
 
 *Fields*
 
