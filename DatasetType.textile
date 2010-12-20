@@ -1,9 +1,19 @@
 New item type proposal: *Dataset*
 
 *Explanation*
+"http://forums.zotero.org/discussion/4771/":http://forums.zotero.org/discussion/4771/
+"http://owl.english.purdue.edu/owl/resource/560/10/":http://owl.english.purdue.edu/owl/resource/560/10/ (under "Data Sets")
 
-_English Name:_
-_Zotero Name:_
-_Fields:_
+*Fields*
+
+|_. Zotero label|_. Zotero fieldname|_. CSL fieldname|
+|Accessed|accessDate|accessed|
+|Database|?|?|
+|Date|date|issued|
+|Record Locator|?|?|
+|Title|title|title|
+|Type|datasetType|genre|
+|URL|url|URL|
 
 *Implications for CSL*
+Do we need a "dataset" CSL item type? "List of CSL 1.0 types":https://bitbucket.org/bdarcus/csl-schema/src/855dcc00cba7/csl-types.rnc
