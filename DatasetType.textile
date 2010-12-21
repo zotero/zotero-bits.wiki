@@ -17,6 +17,7 @@ New item type proposal: *Dataset*
 |Record Locator|?|?|
 |Title|title|title|
 |Type|datasetType|genre|
+|URI|uri|?|
 |URL|url|URL|
 
 *Implications for CSL*
