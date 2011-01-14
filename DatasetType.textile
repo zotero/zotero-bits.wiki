@@ -7,6 +7,7 @@ New item type proposal: *Dataset*
 "http://forums.zotero.org/discussion/7928":http://forums.zotero.org/discussion/7928, "http://forums.zotero.org/discussion/7911/":http://forums.zotero.org/discussion/7911/ and "http://thedata.org/citation/standard":http://thedata.org/citation/standard
 "http://forums.zotero.org/discussion/2303/":http://forums.zotero.org/discussion/2303/
 "http://forums.zotero.org/discussion/10458/":http://forums.zotero.org/discussion/10458/
+"http://blogs.plos.org/mfenner/2011/01/14/datacite-visit-their-new-blog/":http://blogs.plos.org/mfenner/2011/01/14/datacite-visit-their-new-blog/ >> discusses use of DOIs for datasets
 
 *Fields*
 
@@ -14,6 +15,7 @@ New item type proposal: *Dataset*
 |Accessed|accessDate|accessed|
 |Database|?|?|
 |Date|date|issued|
+|DOI|DOI|DOI|
 |Record Locator|?|?|
 |Title|title|title|
 |Type|datasetType|genre|
