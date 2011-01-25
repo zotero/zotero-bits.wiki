@@ -31,5 +31,6 @@ When the hierarchical model is implemented, this would be linked to what now is 
 **General Discussion**
 
 tickets: [1](https://www.zotero.org/trac/ticket/661), [2](https://www.zotero.org/trac/ticket/1023) 
+
 forum discussions: [1](http://forums.zotero.org/discussion/2981/styling-archival-material/), [2](http://forums.zotero.org/discussion/391/1/hierarchical-item-relationships/#Item_48)
  
