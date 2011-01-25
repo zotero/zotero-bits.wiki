@@ -7,6 +7,8 @@ For each proposed change, provide an explanation, preferable with some examples 
 ** [[DatasetType]]. Needs clarification on necessary fields, CSL mappings. "Forum discussion":http://forums.zotero.org/discussion/4771/
 ** [[MusicScoreType]] Music score. "Forum discussion":http://forums.zotero.org/discussion/7706/
 ** [[ExhibitionCatalogType]] Exhibition catalogue ("forum discussion":http://forums.zotero.org/discussion/13142). Somewhat special formatting required in APA and Chicago; perhaps could be supported without modifying CSL?
+** [[ArchivalCollectionType]] Archival Collection (several forum discussions and tickets). Maybe could be mapped to the same CSL type as Data Set?
+
 
 * _Changes to item type / new item type_
 ** [[ArtworkChanges]] Changes to _Artwork_. There seems to be consensus that there is room for improvement, but not on what precisely to change. Thoughts? See "1":http://forums.zotero.org/discussion/1274/, "2":http://forums.zotero.org/discussion/1821/ Specifically, some people feel the type should be split, for images/2D artwork and 3D objects (roughly speaking).
