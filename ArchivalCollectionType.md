@@ -5,6 +5,7 @@
 An archival collection. These are now included in library catalogs and can be imported into Zotero. It would be a great aid in research, archives need to be cited in bibliographies, and this would need to be implemented in hierarchical item types anyway.
 
 English Name: Archival Collection
+
 Zotero Name: archivalCollection
 
 **Fields:**
