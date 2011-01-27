@@ -22,5 +22,7 @@ New item type proposal: *Dataset*
 |URI|uri|?|
 |URL|url|URL|
 
+A new metadata schema has just been released as part of the DataCite initiative: http://www.cdlib.org/cdlinfo/2011/01/24/datacite-metadata-scheme-is-published/
+
 *Implications for CSL*
 Do we need a "dataset" CSL item type? "List of CSL 1.0 types":https://bitbucket.org/bdarcus/csl-schema/src/855dcc00cba7/csl-types.rnc
