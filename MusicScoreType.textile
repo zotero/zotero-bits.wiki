@@ -26,5 +26,8 @@ Unclear. The creator roles certainly need to be mapped to something -- either ex
 As I mentioned in previous posts, just the ability to have composer in the author field, along with lyricist/librettist, should be very useful. Also, a unique "musical score" icon would be helpful for quick identification purposes as well.??
 
 Originally proposed "here":http://forums.zotero.org/discussion/7706/.
-
 "More discussion with proposed fields":http://forums.zotero.org/discussion/18979?page=1#Item_2
+
+*Style guides*
+"University of Virginia Music Library":http://www2.lib.virginia.edu/music/research/citation.html
+"University of Western Ontario Library":http://www.lib.uwo.ca/music/citemus.html
