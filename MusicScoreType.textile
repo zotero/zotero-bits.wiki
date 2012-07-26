@@ -19,7 +19,7 @@ In light of the comment that "[i]deally, a document type for scores would permit
 Unclear. The creator roles certainly need to be mapped to something -- either existing roles or new ones.
 
 *Discussion*
-"asalen on the forums":http://forums.zotero.org/discussion/15636?page=2 writes:
+"asallen on the forums":http://forums.zotero.org/discussion/15636?page=2 writes:
 ??Music catalogers said that there are two unique items for musical scores, and they gave me MARC field numbers for them:
 028 = publisher numbers and plate numbers
 024 = ISMN # (like ISBN, but not around for as much time, so not all scores have them)
